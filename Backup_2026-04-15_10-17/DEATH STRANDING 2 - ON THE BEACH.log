@@ -1,0 +1,294 @@
+22:46:05:976 (00004260) > [Startup] DEATH STRANDING 2: ON THE BEACH
+22:46:05:976 (00004260) > [Startup] ==============
+22:46:05:976 (00004260) > [Startup] 
+22:46:05:976 (00004260) > [Startup] Build: v1.0.48.0
+22:46:05:976 (00004260) > [Startup] Windows 11.0 (build 22621.4317)
+22:46:05:976 (00004260) > [Startup] Distribution platform: Steam
+22:46:05:976 (00004260) > [Startup] Game directory: C:\Users\<username>\Documents\DEATH STRANDING 2 - ON THE BEACH\
+22:46:05:976 (00004260) > [Startup] Working directory: D:\Games\DEATH STRANDING 2
+22:46:05:976 (00004260) > [Startup] Run ID: 1760-60DC-8203-01CC
+22:46:05:976 (00004260) > [Startup] 
+22:46:05:976 (00004260) > [Startup] Memory statistics:
+22:46:05:976 (00004260) > [Startup]   Total RAM = 63.1 GB (64633 MB)
+22:46:05:976 (00004260) > [Startup]   Avail RAM = 51.4 GB (52643 MB)
+22:46:05:976 (00004260) > [Startup]   Total virtual memory = 131072.0 GB (134217727 MB)
+22:46:05:976 (00004260) > [Startup]   Avail virtual memory = 131067.3 GB (134212916 MB)
+22:46:05:976 (00004260) > [Startup]   Total page file = 67.1 GB (68729 MB)
+22:46:05:976 (00004260) > [Startup]   Avail page file = 54.1 GB (55412 MB)
+22:46:05:976 (00004260) > [Startup] 
+22:46:05:976 (00004260) > [Startup] RAM info:
+22:46:05:976 (00004260) > [Startup]   Part:  K3KLALA0DM-MGCU     
+22:46:05:976 (00004260) > [Startup]   Size:   16.0 GB ( 16384 MB)
+22:46:05:976 (00004260) > [Startup]   Speed: 7500 MHz
+22:46:05:976 (00004260) > [Startup] 
+22:46:05:976 (00004260) > [Startup]   Part:  K3KLALA0DM-MGCU     
+22:46:05:976 (00004260) > [Startup]   Size:   16.0 GB ( 16384 MB)
+22:46:05:976 (00004260) > [Startup]   Speed: 7500 MHz
+22:46:05:976 (00004260) > [Startup] 
+22:46:05:976 (00004260) > [Startup]   Part:  K3KLALA0DM-MGCU     
+22:46:05:976 (00004260) > [Startup]   Size:   16.0 GB ( 16384 MB)
+22:46:05:976 (00004260) > [Startup]   Speed: 7500 MHz
+22:46:05:976 (00004260) > [Startup] 
+22:46:05:976 (00004260) > [Startup]   Part:  K3KLALA0DM-MGCU     
+22:46:05:976 (00004260) > [Startup]   Size:   16.0 GB ( 16384 MB)
+22:46:05:976 (00004260) > [Startup]   Speed: 7500 MHz
+22:46:05:976 (00004260) > [Startup] 
+22:46:05:976 (00004260) > [Startup] 
+22:46:05:976 (00004260) > [Steam] Initializing.
+22:46:05:976 (00004260) > [Steam] Successfully initialized.
+22:46:05:976 (00004260) > [Steam] Currently connected to 0 remote sessions
+22:46:05:976 (00004260) > [NxSteam] End previously existing file batch, did the game quit abnormally while saving?
+22:46:05:976 (00004260) > [Steam] Steam beta branch: unknown
+22:46:09:029 (00004260) > [NxApp] PreInit
+22:46:09:029 (00004260) > [SwapChain] Initializing...
+22:46:09:029 (00004260) > [DXGI] Initializing...
+22:46:10:584 (00004260) > [NxApp] Streamline was successfully initialized.
+22:46:10:584 (00004260) > [DXGI] Successfully initialized.
+22:46:10:584 (00004260) > [Render] Enumerating adapters:
+22:46:10:584 (00004260) > [Render] 	Adapter 0:
+22:46:10:584 (00004260) > [Monitor] 		Description             : NVIDIA GeForce RTX 5090 Laptop GPU
+22:46:10:584 (00004260) > [Monitor] 		Vendor                  : nVidia (10de)
+22:46:10:584 (00004260) > [Monitor] 		Device                  : 2c18
+22:46:10:584 (00004260) > [Monitor] 		Sub system              : 33991043
+22:46:10:584 (00004260) > [Monitor] 		Revision                : 161
+22:46:10:584 (00004260) > [Monitor] 		Dedicated Video Memory  : 24137 MB
+22:46:10:584 (00004260) > [Monitor] 		Dedicated System Memory : 0000 MB
+22:46:10:584 (00004260) > [Monitor] 		Shared System Memory    : 32316 MB
+22:46:10:584 (00004260) > [Monitor] 
+22:46:10:584 (00004260) > [Render] Loading NVAPI...
+22:46:10:590 (00004260) > [Render] Done loading NVAPI
+22:46:10:590 (00004260) > [Render] 	Adapter 1:
+22:46:10:590 (00004260) > [Monitor] 		Description             : AMD Radeon(TM) 890M Graphics
+22:46:10:590 (00004260) > [Monitor] 		Vendor                  : AMD (1002)
+22:46:10:590 (00004260) > [Monitor] 		Device                  : 150e
+22:46:10:590 (00004260) > [Monitor] 		Sub system              : 33991043
+22:46:10:590 (00004260) > [Monitor] 		Revision                : 193
+22:46:10:590 (00004260) > [Monitor] 		Dedicated Video Memory  : 0337 MB
+22:46:10:590 (00004260) > [Monitor] 		Dedicated System Memory : 0000 MB
+22:46:10:590 (00004260) > [Monitor] 		Shared System Memory    : 32316 MB
+22:46:10:590 (00004260) > [Monitor] 
+22:46:10:590 (00004260) > [Render] Loading ADL...
+22:46:10:637 (00004260) > [Render] AGS init succeeded
+22:46:10:637 (00004260) > [Render] AGS Radeon Software Version: 25.20.18.01
+22:46:10:637 (00004260) > [Render] Done loading ADL and AGS
+22:46:10:637 (00004260) > [Render] 	Adapter 2:
+22:46:10:637 (00004260) > [Monitor] 		Description             : Microsoft Basic Render Driver
+22:46:10:637 (00004260) > [Monitor] 		Vendor                  : Unknown (1414)
+22:46:10:637 (00004260) > [Monitor] 		Device                  : 8c
+22:46:10:637 (00004260) > [Monitor] 		Sub system              : 0
+22:46:10:637 (00004260) > [Monitor] 		Revision                : 0
+22:46:10:637 (00004260) > [Monitor] 		Dedicated Video Memory  : 0000 MB
+22:46:10:637 (00004260) > [Monitor] 		Dedicated System Memory : 0000 MB
+22:46:10:637 (00004260) > [Monitor] 		Shared System Memory    : 32316 MB
+22:46:10:637 (00004260) > [Monitor] 
+22:46:10:637 (00004260) > [Render] Enumerating monitors:
+22:46:10:638 (00004260) > [Render] 	Monitor 0: handle = 0000000000010001, size aspect = 1.59, resolution aspect = 1.60, rounded aspect = 1.60
+22:46:10:638 (00004260) > [Render] 
+22:46:10:638 (00004260) > [Render] Failed to get the nvidia display handle
+22:46:10:639 (00004260) > [Render] Failed to get the nvidia display output ID
+22:46:10:666 (00004260) > [Render] 	Monitor handle = 0000000000010001, pixel aspect ratio = 1.00
+22:46:10:667 (00004260) > [SwapChain] Successfully initialized.
+22:46:10:667 (00004260) > [Render] Enumerating Display Modes:
+22:46:10:667 (00004260) > [Render] Querying ADL for Eyefinity modes
+22:46:10:668 (00004260) > [Render] Querying NVAPI for Surround modes
+22:46:10:669 (00004260) > [Render] NvAPI_DISP_GetGDIPrimaryDisplayId returned NVAPI_NVIDIA_DEVICE_NOT_FOUND (fffffffa)
+
+22:46:10:669 (00004260) > [Render] 	Monitor '1 (NVIDIA GeForce RTX 5090 Laptop GPU(1))' (0000000000010001): rect(0 3840 0 2400)
+22:46:10:669 (00004260) > [Render] 		- Mode  0 : 1920 x 1080 @  60 Hz, stereo = 0, hdr = 0 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode  1 : 1920 x 1080 @  60 Hz, stereo = 0, hdr = 0 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode  2 : 1920 x 1080 @ 120 Hz, stereo = 0, hdr = 0 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode  3 : 1920 x 1080 @ 120 Hz, stereo = 0, hdr = 0 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode  4 : 1920 x 1200 @  60 Hz, stereo = 0, hdr = 0 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode  5 : 1920 x 1200 @  60 Hz, stereo = 0, hdr = 0 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode  6 : 1920 x 1200 @ 120 Hz, stereo = 0, hdr = 0 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode  7 : 1920 x 1200 @ 120 Hz, stereo = 0, hdr = 0 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode  8 : 2048 x 1536 @  60 Hz, stereo = 0, hdr = 0 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode  9 : 2048 x 1536 @  60 Hz, stereo = 0, hdr = 0 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode 10 : 2048 x 1536 @ 120 Hz, stereo = 0, hdr = 0 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode 11 : 2048 x 1536 @ 120 Hz, stereo = 0, hdr = 0 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode 12 : 2560 x 1600 @  60 Hz, stereo = 0, hdr = 0 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode 13 : 2560 x 1600 @  60 Hz, stereo = 0, hdr = 0 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode 14 : 2560 x 1600 @ 120 Hz, stereo = 0, hdr = 0 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode 15 : 2560 x 1600 @ 120 Hz, stereo = 0, hdr = 0 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode 16 : 3840 x 2400 @  60 Hz, stereo = 0, hdr = 0 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode 17 : 3840 x 2400 @ 120 Hz, stereo = 0, hdr = 0 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode 18 : 1920 x 1080 @  60 Hz, stereo = 0, hdr = 1 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode 19 : 1920 x 1080 @ 120 Hz, stereo = 0, hdr = 1 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode 20 : 1920 x 1200 @  60 Hz, stereo = 0, hdr = 1 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode 21 : 1920 x 1200 @ 120 Hz, stereo = 0, hdr = 1 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode 22 : 2048 x 1536 @  60 Hz, stereo = 0, hdr = 1 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode 23 : 2048 x 1536 @ 120 Hz, stereo = 0, hdr = 1 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode 24 : 2560 x 1600 @  60 Hz, stereo = 0, hdr = 1 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode 25 : 2560 x 1600 @ 120 Hz, stereo = 0, hdr = 1 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode 26 : 3840 x 2400 @  60 Hz, stereo = 0, hdr = 1 exclusive = 0
+22:46:10:669 (00004260) > [Render] 		- Mode 27 : 3840 x 2400 @ 120 Hz, stereo = 0, hdr = 1 exclusive = 0
+22:46:10:669 (00004260) > [Render] ***** Additional Monitor Output Info *****
+22:46:10:669 (00004260) > [Render] 		BitsPerColor: 10
+22:46:10:669 (00004260) > [Render] 		Primaries: R=0.6797;0.3193  G=0.2402;0.7129  B=0.1396;0.0449  White-Point=0.3125;0.3291
+22:46:10:669 (00004260) > [Render] 		HDR: Yes (Color Space: DXGI_COLOR_SPACE_RGB_FULL_G2084_NONE_P2020)
+22:46:10:669 (00004260) > [Render] 		Luminance: Min=0.0000 Max=732.6300 MaxFullFrame=321.4414
+22:46:10:669 (00004260) > [Render] ******************************************
+22:46:10:669 (00004260) > [Render] 
+22:46:13:818 (00004260) > [NxApp] Querying GPU Driver Info...
+22:46:13:818 (00004260) > [NxApp] Enumerating available display adapters:
+22:46:13:832 (00004260) > [NxApp] 		AMD Radeon(TM) 890M Graphics
+22:46:13:832 (00004260) > [NxApp] 		NVIDIA GeForce RTX 5090 Laptop GPU (active)
+22:46:13:832 (00004260) > [NxApp] Successfully found GPU Driver Info
+22:46:13:832 (00004260) > [D3D] Max supported feature level: 11.0
+22:46:13:832 (00004260) > [Render] Disabled D3D12 experimentals
+22:46:14:205 (00004260) > [Render] VMEM Budget: 23369 MB
+22:46:14:205 (00004260) > [Render] VMEM Available: 23360 MB
+22:46:15:425 (00004260) > [Render] GPU node count: 1
+22:46:15:489 (00004260) > [NxD3D] RAY TRACING ENABLED: Ray Tracing Tier 1.1 support detected
+22:46:15:489 (00004260) > [NxLowLatency] Reflex support result:Result::eOk
+22:46:15:491 (00004260) > [NxFrameGen] DLSSG support result: Result::eOk
+22:46:15:491 (00004260) > [NxFrameGen] Max generated DLSSG frames: 3
+22:46:15:491 (00004260) > [NxFrameGen] DLSSG vsync supported: 0
+22:46:15:491 (00004260) > [NxApp] PreInit successful.
+22:46:15:537 (00004260) > [NxLowLatency] XeLL init, code = 0
+22:46:15:538 (00004260) > [NxLowLatency] Anti-Lag2 not supported. Error code (-2147024890)
+22:46:15:567 (00004260) > [NxUpscaler] SL DLSS support: Result::eOk
+22:46:15:615 (00004260) > [NxUpscaler] XeSS init, code = 0
+22:46:15:665 (00004260) > [Input] Keyboard language: "English (United States)" (id: 1033)
+22:46:15:665 (00004260) > [Input] Keyboard physical layout: "US" (id: 00000409)
+22:46:15:665 (00004260) > [Input] Joystick            ""   product 12320 vendor 12625 version 2 usage 14 usagePage 65280 xinput no
+22:46:15:665 (00004260) > [Input] Joystick            ""   product 12320 vendor 12625 version 2 usage 1 usagePage 12 xinput no
+22:46:15:665 (00004260) > [Input] Human Input Device  "Weida Seamless Pairing Device"   product 3585 vendor 9589 version 16384 usage 1 usagePage 65524
+22:46:15:665 (00004260) > [Input] Human Input Device  "HID-compliant vendor-defined device"   product 21872 vendor 2821 version 0 usage 14 usagePage 65472
+22:46:15:665 (00004260) > [Input] Human Input Device  "HID-compliant vendor-defined device"   product 21872 vendor 2821 version 0 usage 14 usagePage 65472
+22:46:15:665 (00004260) > [Input] Human Input Device  "HID-compliant system multi-axis controller"   product 21872 vendor 2821 version 0 usage 14 usagePage 1
+22:46:15:665 (00004260) > [Input] Human Input Device  "HID-compliant pen"   product 3585 vendor 9589 version 16384 usage 2 usagePage 13
+22:46:15:665 (00004260) > [Input] Joystick            ""   product 8484 vendor 6700 version 272 usage 1 usagePage 12 xinput no
+22:46:15:665 (00004260) > [Input] Human Input Device  "HID-compliant touch screen"   product 3585 vendor 9589 version 16384 usage 4 usagePage 13
+22:46:15:665 (00004260) > [Input] Joystick            ""   product 6582 vendor 2821 version 1 usage 12 usagePage 1 xinput no
+22:46:15:665 (00004260) > [Input] Human Input Device  "HID-compliant vendor-defined device"   product 564 vendor 10248 version 769 usage 1 usagePage 65280
+22:46:15:665 (00004260) > [Input] Joystick            ""   product 6582 vendor 2821 version 1 usage 1 usagePage 12 xinput no
+22:46:15:665 (00004260) > [Input] Human Input Device  "HID-compliant vendor-defined device"   product 564 vendor 10248 version 769 usage 199 usagePage 65280
+22:46:15:665 (00004260) > [Input] Joystick            ""   product 6582 vendor 2821 version 1 usage 121 usagePage 65329 xinput no
+22:46:15:665 (00004260) > [Input] Human Input Device  "Microsoft Input Configuration Device"   product 0 vendor 0 version 0 usage 0 usagePage 0
+22:46:15:665 (00004260) > [Input] Joystick            ""   product 6582 vendor 2821 version 1 usage 118 usagePage 65329 xinput no
+22:46:15:665 (00004260) > [Input] Human Input Device  "ASUS Precision Touchpad(Dial)"   product 564 vendor 10248 version 769 usage 5 usagePage 13
+22:46:15:665 (00004260) > [Input] Joystick            ""   product 6582 vendor 2821 version 1 usage 207 usagePage 65410 xinput no
+22:46:15:665 (00004260) > [Input] Joystick            ""   product 6582 vendor 2821 version 1 usage 65295 usagePage 65417 xinput no
+22:46:15:665 (00004260) > [Input] Mouse               "HID-compliant mouse"   id 256 buttons 5 sampleRate 0 horizontalWheel no
+22:46:15:665 (00004260) > [Input] Mouse               "HID-compliant mouse"   id 256 buttons 5 sampleRate 0 horizontalWheel no
+22:46:15:665 (00004260) > [Input] Mouse               "HID-compliant mouse"   id 256 buttons 2 sampleRate 0 horizontalWheel no
+22:46:15:665 (00004260) > [Input] Keyboard            "HID Keyboard Device"   type 81 subType 0 mode 1 function 12 indicators 3 total 264
+22:46:15:666 (00004260) > [Input] Keyboard            "HID Keyboard Device"   type 81 subType 0 mode 1 function 12 indicators 3 total 232
+22:46:15:666 (00004260) > [Input] Keyboard            "HID Keyboard Device"   type 81 subType 0 mode 1 function 12 indicators 3 total 154
+22:46:15:672 (00004260) > [Input] PsPc libScePad.dll not detected
+22:46:15:672 (00004260) > [Input] Using LibScePad
+22:46:15:673 (00004260) > [XInput] Enumerating available xusb hid devices:
+
+22:46:50:154 (00004260) > [NxLowLatency] Reflex support result:Result::eOk
+22:46:50:167 (00004260) > [NxFrameGen] DLSSG support result: Result::eOk
+22:46:50:167 (00004260) > [NxFrameGen] Max generated DLSSG frames: 3
+22:46:50:167 (00004260) > [NxFrameGen] DLSSG vsync supported: 0
+22:46:50:167 (00004260) > [Settings] Applied settings to preset: P
+22:46:50:167 (00004260) > [NxApp] Driver Desc: NVIDIA GeForce RTX 5090 Laptop GPU
+22:46:50:167 (00004260) > [NxApp] Driver Version: 595.79
+22:46:50:167 (00004260) > [**************************************************Display + Graphics Settings**************************************************] 
+22:46:50:167 (00004260) > [Settings] DirectX Version: 12
+22:46:50:167 (00004260) > [Settings] Window mode: Fullscreen
+22:46:50:167 (00004260) > [Settings] Fullscreen display mode:
+22:46:50:167 (00004260) > [Settings] 	Displaying on monitor: 0
+22:46:50:167 (00004260) > [Settings] 	Resolution: 1920x1200
+22:46:50:167 (00004260) > [Settings] 	HDR: Off
+22:46:50:167 (00004260) > [Settings] 	OS reported Refresh rate: 120
+22:46:50:167 (00004260) > [Settings] 	VSync: Off
+22:46:50:167 (00004260) > [Settings] 	Low Latency: Reflex+Boost
+22:46:50:168 (00004260) > [Settings] 	Frame generation: DLSSG
+22:46:50:168 (00004260) > [Settings] 	Max generated frames: 3
+22:46:50:168 (00004260) > [Settings] 	Dynamic resolution FPS target: 0
+22:46:50:168 (00004260) > [Settings] Anti aliasing: DLAA
+22:46:50:168 (00004260) > [Settings] Upscale method: DLSS
+22:46:50:168 (00004260) > [Settings] Upscale quality: Ultra Performance
+22:46:50:168 (00004260) > [Settings] Upscale sharpen value: 0.000000
+22:46:50:168 (00004260) > [Settings] Graphics Options:
+22:46:50:168 (00004260) > [Settings] 	Texture Quality: Low
+22:46:50:168 (00004260) > [Settings] 	Texture Filtering: Trilinear
+22:46:50:168 (00004260) > [Settings] 	Shadow Quality: Lowest
+22:46:50:168 (00004260) > [Settings] 	Shadow Res: Lowest
+22:46:50:168 (00004260) > [Settings] 	Depth of Field: Medium
+22:46:50:168 (00004260) > [Settings] 	Level of Detail: Lowest
+22:46:50:168 (00004260) > [Settings] 	Terrain Quality: Low
+22:46:50:168 (00004260) > [Settings] 	Clouds Quality: Low
+22:46:50:168 (00004260) > [Settings] 	Ambient Occlusion: Off
+22:46:50:168 (00004260) > [Settings] 	Reflections: Off
+22:46:50:168 (00004260) > [Settings] 	Translucency Quality: Default
+
+22:46:50:168 (00004260) > [Settings] 	Bloom: On
+22:46:50:168 (00004260) > [Settings] 	Vignette: On
+22:46:50:168 (00004260) > [Settings] 	Motion Blur: 0.000000
+22:46:50:168 (00004260) > [Settings] 	FOV Correction: 1.000000
+22:46:50:168 (00004260) > [Settings] 	Sharpness: 0.500000
+22:46:50:168 (00004260) > [Settings] 	Lens Flares: On
+22:46:50:168 (00004260) > [Settings] 	Screen Space Shadows: Off
+22:46:50:168 (00004260) > [**************************************************Display + Graphics Settings**************************************************] 
+22:46:50:168 (00004260) > [NxApp] Initializing module prefetch thread
+22:46:50:168 (00004260) > [NxProcessorInfo] Processor info:
+22:46:50:168 (00004260) > [NxProcessorInfo] 	Description:             	AMD Ryzen AI 9 HX 370 w/ Radeon 890M           
+22:46:50:168 (00004260) > [NxProcessorInfo] 	Group Count:       	1
+22:46:50:168 (00004260) > [NxProcessorInfo] 	Physical Core:     	12
+22:46:50:168 (00004260) > [NxProcessorInfo] 		Performance Core:   4
+22:46:50:168 (00004260) > [NxProcessorInfo] 		Efficiency  Core:   8
+22:46:50:168 (00004260) > [NxProcessorInfo] 	Logical  Core:     	24
+22:46:50:168 (00004260) > [NxProcessorInfo] 	Distinct L3 Cache: 	2
+22:46:50:168 (00004260) > [NxProcessorInfo] 	Family:            	26
+22:46:50:168 (00004260) > [NxProcessorInfo] 	Model:             	36
+22:46:50:168 (00004260) > [NxProcessorInfo] 	Name:              	AMD Ryzen AI 9 HX 370 w/ Radeon 890M           
+22:46:50:168 (00004260) > [NxProcessorInfo] 	AVX:               	1
+22:46:50:168 (00004260) > [NxProcessorInfo] 	F16C:              	1
+22:46:50:168 (00004260) > [NxProcessorInfo] 	AVX2:              	1
+22:46:50:168 (00004260) > [NxProcessorInfo] 	NormalAffinity(auto)
+22:46:50:370 (00004260) > [NxApp] Creating window...
+22:46:50:409 (00010128) > [GameWindow] UpdateState bVisible true
+22:46:50:432 (00004260) > [NxApp] Window created.
+22:46:50:432 (00004260) > [NxApp] Initializing swapchain...
+22:46:50:432 (00002796) > [SwapChain] Creating...
+22:46:50:433 (00002796) > [NxSwapChainImpl] Swapchain native backbuffer (windows) resolution: 3840x2400
+22:46:50:844 (00002796) > [DXGI] Created swapchain.
+22:46:50:854 (00002796) > [SwapChain] Successfully created.
+22:46:50:854 (00002796) > [NxSwapChainImpl] Swapchain native backbuffer (windows) resolution: 3840x2400
+22:46:50:854 (00004260) > [NxApp] Swapchain initialized
+22:46:50:854 (00004260) > [NxApp] Initializing renderer...
+22:46:50:854 (00004260) > [NxApp] Renderer initialized
+22:46:50:854 (00004260) > [Render] UMA = False, CacheCoherentUMA = False
+22:46:50:854 (00004260) > [Render] Tight alignment support: yes
+22:46:50:931 (00004260) > [PSO] Loaded 25277 shader hashes, 40837 descriptors from appdir:HashDB.bin
+22:46:50:932 (00004260) > [PSO] Loaded 101 shader hashes, 805 descriptors from appdata:UserHashDB.bin
+22:46:51:124 (00003552) > [PSN Account Linking] [PSN] User 1638 signed in
+22:46:53:440 (00012192) > [PSN Account Linking] AuthenticationRequest: 200
+22:46:53:441 (00012192) > [PSN Account Linking] GetConfigData: 400
+22:46:53:443 (00012192) > [PSN Account Linking] RegistrationProduct: 200
+22:46:53:469 (00004260) > [PSN Account Linking] Auth Complete
+22:46:54:617 (00004260) > [Steam] Stats received: 1
+22:47:05:964 (00004216) > [Render] Working set: 6051MB Page file: 10749MB Video Budget: 23369MB Video Usage: 4632MB Sys Budget: 31548MB Sys Usage: 632MB Tex Usage: 490MB Tex Budget: 924MB Mesh Usage: 237MB Mesh Budget: 302MB PSO Hitches: 0 (0.000ms Draw, 0.000ms, Async) Demoted: 0MB fps: 24.100000
+22:47:08:002 (00018452) > [PSN Account Linking] AuthenticationRequest: 200
+22:47:08:002 (00012192) > [PSN Account Linking] GetConfigData: 200
+22:47:08:003 (00006328) > [PSN Account Linking]     registration: enabled
+22:47:08:003 (00018452) > [PSN Account Linking] RegistrationProduct: 200
+22:47:08:003 (00012192) > [PSN Account Linking] GetRegisteredAccount: 200
+22:47:08:015 (00004260) > [PSN Account Linking] Auth Complete
+22:47:18:960 (00012192) > [PSN Account Linking] AuthenticationRequest: 200
+22:47:18:960 (00012192) > [PSN Account Linking] GetConfigData: 400
+22:47:18:961 (00012192) > [PSN Account Linking] RegistrationProduct: 200
+22:47:19:130 (00004260) > [PSN Account Linking] Auth Complete
+22:48:05:976 (00004216) > [Render] Working set: 7940MB Page file: 14160MB Video Budget: 23369MB Video Usage: 6348MB Sys Budget: 31548MB Sys Usage: 703MB Tex Usage: 1073MB Tex Budget: 1109MB Mesh Usage: 857MB Mesh Budget: 1105MB PSO Hitches: 0 (0.000ms Draw, 0.000ms, Async) Demoted: 0MB fps: 46.766666
+22:49:05:981 (00004216) > [Render] Working set: 8073MB Page file: 14284MB Video Budget: 23369MB Video Usage: 6446MB Sys Budget: 31548MB Sys Usage: 705MB Tex Usage: 1094MB Tex Budget: 1109MB Mesh Usage: 930MB Mesh Budget: 1105MB PSO Hitches: 0 (0.000ms Draw, 0.000ms, Async) Demoted: 0MB fps: 22.516666
+22:50:06:011 (00004216) > [Render] Working set: 8226MB Page file: 14526MB Video Budget: 23369MB Video Usage: 6669MB Sys Budget: 31548MB Sys Usage: 705MB Tex Usage: 1099MB Tex Budget: 1128MB Mesh Usage: 1071MB Mesh Budget: 1105MB PSO Hitches: 0 (0.000ms Draw, 0.000ms, Async) Demoted: 0MB fps: 27.066668
+22:51:06:032 (00004216) > [Render] Working set: 8193MB Page file: 14392MB Video Budget: 23369MB Video Usage: 6445MB Sys Budget: 31548MB Sys Usage: 705MB Tex Usage: 1097MB Tex Budget: 1128MB Mesh Usage: 929MB Mesh Budget: 1105MB PSO Hitches: 0 (0.000ms Draw, 0.000ms, Async) Demoted: 0MB fps: 33.549999
+22:52:06:064 (00004216) > [Render] Working set: 8201MB Page file: 14279MB Video Budget: 23369MB Video Usage: 6447MB Sys Budget: 31548MB Sys Usage: 706MB Tex Usage: 1098MB Tex Budget: 1128MB Mesh Usage: 930MB Mesh Budget: 1105MB PSO Hitches: 0 (0.000ms Draw, 0.000ms, Async) Demoted: 0MB fps: 22.266666
+22:53:06:065 (00004216) > [Render] Working set: 8224MB Page file: 14525MB Video Budget: 23369MB Video Usage: 6671MB Sys Budget: 31548MB Sys Usage: 706MB Tex Usage: 1100MB Tex Budget: 1128MB Mesh Usage: 1071MB Mesh Budget: 1105MB PSO Hitches: 0 (0.000ms Draw, 0.000ms, Async) Demoted: 0MB fps: 30.100000
+22:54:06:063 (00004216) > [Render] Working set: 8387MB Page file: 14835MB Video Budget: 23369MB Video Usage: 6795MB Sys Budget: 31548MB Sys Usage: 705MB Tex Usage: 1074MB Tex Budget: 1128MB Mesh Usage: 1039MB Mesh Budget: 1105MB PSO Hitches: 0 (0.000ms Draw, 0.000ms, Async) Demoted: 0MB fps: 22.033333
+22:55:06:085 (00004216) > [Render] Working set: 8448MB Page file: 14865MB Video Budget: 23369MB Video Usage: 6767MB Sys Budget: 31548MB Sys Usage: 709MB Tex Usage: 1145MB Tex Budget: 1128MB Mesh Usage: 1104MB Mesh Budget: 1105MB PSO Hitches: 0 (0.000ms Draw, 0.000ms, Async) Demoted: 0MB fps: 23.600000
+22:56:06:123 (00004216) > [Render] Working set: 8574MB Page file: 14950MB Video Budget: 23369MB Video Usage: 6732MB Sys Budget: 31548MB Sys Usage: 710MB Tex Usage: 1144MB Tex Budget: 1128MB Mesh Usage: 1038MB Mesh Budget: 1105MB PSO Hitches: 0 (0.000ms Draw, 0.000ms, Async) Demoted: 0MB fps: 26.900000
+22:57:06:132 (00004216) > [Render] Working set: 8574MB Page file: 15144MB Video Budget: 23369MB Video Usage: 6913MB Sys Budget: 31548MB Sys Usage: 711MB Tex Usage: 1124MB Tex Budget: 1128MB Mesh Usage: 1076MB Mesh Budget: 1105MB PSO Hitches: 0 (0.000ms Draw, 0.000ms, Async) Demoted: 0MB fps: 19.916666
+22:58:06:135 (00004216) > [Render] Working set: 8591MB Page file: 14918MB Video Budget: 23369MB Video Usage: 6748MB Sys Budget: 31548MB Sys Usage: 712MB Tex Usage: 1122MB Tex Budget: 1143MB Mesh Usage: 1099MB Mesh Budget: 1115MB PSO Hitches: 0 (0.000ms Draw, 0.000ms, Async) Demoted: 0MB fps: 27.350000
+22:59:06:139 (00004216) > [Render] Working set: 8602MB Page file: 14951MB Video Budget: 23369MB Video Usage: 6773MB Sys Budget: 31548MB Sys Usage: 713MB Tex Usage: 1128MB Tex Budget: 1143MB Mesh Usage: 1093MB Mesh Budget: 1115MB PSO Hitches: 0 (0.000ms Draw, 0.000ms, Async) Demoted: 0MB fps: 30.133333
+23:00:06:144 (00004216) > [Render] Working set: 8610MB Page file: 15078MB Video Budget: 23369MB Video Usage: 6904MB Sys Budget: 31548MB Sys Usage: 713MB Tex Usage: 1055MB Tex Budget: 1143MB Mesh Usage: 984MB Mesh Budget: 1119MB PSO Hitches: 0 (0.000ms Draw, 0.000ms, Async) Demoted: 0MB fps: 24.500000
+23:01:06:173 (00004216) > [Render] Working set: 8647MB Page file: 15074MB Video Budget: 23369MB Video Usage: 6832MB Sys Budget: 31548MB Sys Usage: 713MB Tex Usage: 1157MB Tex Budget: 1143MB Mesh Usage: 1097MB Mesh Budget: 1119MB PSO Hitches: 0 (0.000ms Draw, 0.000ms, Async) Demoted: 0MB fps: 23.783333
+23:02:06:189 (00004216) > [Render] Working set: 8643MB Page file: 14957MB Video Budget: 23369MB Video Usage: 6771MB Sys Budget: 31548MB Sys Usage: 713MB Tex Usage: 1157MB Tex Budget: 1143MB Mesh Usage: 1101MB Mesh Budget: 1119MB PSO Hitches: 0 (0.000ms Draw, 0.000ms, Async) Demoted: 0MB fps: 21.100000
+23:03:06:223 (00004216) > [Render] Working set: 8642MB Page file: 14926MB Video Budget: 23369MB Video Usage: 6741MB Sys Budget: 31548MB Sys Usage: 713MB Tex Usage: 1159MB Tex Budget: 1143MB Mesh Usage: 1092MB Mesh Budget: 1124MB PSO Hitches: 0 (0.000ms Draw, 0.000ms, Async) Demoted: 0MB fps: 20.650000
+23:04:06:222 (00004216) > [Render] Working set: 8642MB Page file: 14923MB Video Budget: 23369MB Video Usage: 6739MB Sys Budget: 31548MB Sys Usage: 713MB Tex Usage: 1159MB Tex Budget: 1143MB Mesh Usage: 1092MB Mesh Budget: 1124MB PSO Hitches: 0 (0.000ms Draw, 0.000ms, Async) Demoted: 0MB fps: 21.316668
+23:05:06:253 (00004216) > [Render] Working set: 8642MB Page file: 14940MB Video Budget: 23369MB Video Usage: 6755MB Sys Budget: 31548MB Sys Usage: 713MB Tex Usage: 1159MB Tex Budget: 1143MB Mesh Usage: 1106MB Mesh Budget: 1124MB PSO Hitches: 0 (0.000ms Draw, 0.000ms, Async) Demoted: 0MB fps: 21.516666
